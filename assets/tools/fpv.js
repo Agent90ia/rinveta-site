@@ -54,8 +54,10 @@
     $("fv-acts").hidden = !res.docs.length;
   }
 
+  function okExt(list) { for (var i = 0; i < list.length; i++) if (/\.(xml|p7m|zip)$/i.test(list[i].name || "")) return true; return false; }
   async function handleFiles(list) {
     if (!list || !list.length || busy) return;
+    if (!okExt(list)) { msg("Formato non supportato: servono file .p7m, .xml o .zip. Nulla è stato caricato.", true); return; }
     busy = true; msg("Lettura in corso, sul tuo computer…");
     try {
       var inputs = [];
