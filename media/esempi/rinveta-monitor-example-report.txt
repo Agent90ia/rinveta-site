@@ -1,0 +1,24 @@
+RINVETA MONITOR - SAMPLE WEEKLY REPORT
+Site followed: rinveta.com (our own website; no third-party data).
+Built from the public sitemap with our sitemap_diff script, the same way as the report you would receive for a competitor.
+In your report: one such file per site, every Monday, by email.
+How to read it: "New pages" = pages that appeared since the previous snapshot (new products, offers, pricing or blog pages);
+"Removed pages" = pages that went away; "Updated pages" = pages whose last-modified date changed.
+Here: 3 new pages were published between the two snapshots (the Monitor offer page and the Audit offer page in English and Italian).
+
+## Sitemap changes
+
+- Previous snapshot: sitemap of rinveta.com as of 2026-12-01 (22 URLs)
+- New snapshot: sitemap of rinveta.com as of 2026-12-02 (25 URLs)
+- Added: 3 | Removed: 0 | Updated (lastmod changed): 0
+
+## New pages
+- https://rinveta.com/audit-website-pdf/
+- https://rinveta.com/competitor-sitemap-monitor/
+- https://rinveta.com/it/audit-sito-pdf/
+
+## Removed pages
+_none_
+
+## Updated pages
+_none_
